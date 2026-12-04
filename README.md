@@ -1,6 +1,6 @@
 # Antigravity (agy) Skills Plugin Collection
 
-Portable backup of **97 Antigravity skills** organized into **4 usage-based plugins** (each with its own `plugin.json`, `skills/`, and `mcp_config.json` where applicable), ready to push to GitHub and clone/install on any laptop.
+Portable backup of **97 Antigravity skills** organized into **5 usage-based plugins** (each with its own `plugin.json`, `skills/`, and `mcp_config.json` where applicable), ready to clone from GitHub and install on any laptop.
 
 ## Plugins Included
 
@@ -8,7 +8,8 @@ Portable backup of **97 Antigravity skills** organized into **4 usage-based plug
 |---|---:|---|---|
 | [`ai-ml/`](./ai-ml) | 8 | `langchain-docs`, `langchain-reference` | LLM agents (LangChain, LangGraph, Deep Agents), LangSmith tracing/monitoring/experiments, Harbor eval engineering, AI specs & eval reviews |
 | [`frontend-design/`](./frontend-design) | 3 | — | Frontend UI design contracts (`UI-SPEC.md`), HTML design sketching, 6-pillar visual UI audits |
-| [`coding-engineering/`](./coding-engineering) | 19 | — | Engineering workflows (Gravitas + Superpowers): brainstorming, planning, TDD, systematic debugging, parallel subagents, git worktrees, code review, skill authoring |
+| [`coding-engineering/`](./coding-engineering) | 4 | — | Gravitas reliability workflows (`gravitas`, `gravitas-highstakes`, `gravitas-python`, `gravitas-typescript`) |
+| [`superpowers/`](./superpowers) | 15 | — | Superpowers workflows: brainstorming, planning, TDD, systematic debugging, parallel subagents, git worktrees, code review, verification, skill authoring |
 | [`gsd-project-workflow/`](./gsd-project-workflow) | 67 | `gsd` | Spec-driven project lifecycle: roadmapping, milestones, phases, codebase mapping, security/verification gates, workspaces & workstreams |
 
 > Built-in `agy` skills (such as `plugin`, `agy-customizations`, `run-workflow`, `native_swarm`, etc.) are not duplicated here because every `agy` installation already bundles them.
@@ -39,6 +40,7 @@ Portable backup of **97 Antigravity skills** organized into **4 usage-based plug
    agy plugin install ./ai-ml
    agy plugin install ./frontend-design
    agy plugin install ./coding-engineering
+   agy plugin install ./superpowers
    agy plugin install ./gsd-project-workflow
    ```
 

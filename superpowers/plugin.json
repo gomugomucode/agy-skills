@@ -1,0 +1,11 @@
+{
+  "name": "superpowers",
+  "displayName": "Superpowers",
+  "version": "7.0.2",
+  "description": "Structured engineering workflows: brainstorming, planning, TDD, systematic debugging, parallel subagents, git worktrees, code review, verification, and skill authoring.",
+  "suggestedPrompts": [
+    "Brainstorm and write an implementation plan before coding",
+    "Debug this failing test systematically",
+    "Implement this feature using test-driven development"
+  ]
+}

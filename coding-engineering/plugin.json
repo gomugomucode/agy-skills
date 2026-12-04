@@ -1,11 +1,11 @@
 {
   "name": "coding-engineering",
-  "displayName": "Coding & Engineering Workflows",
+  "displayName": "Gravitas Coding & Engineering",
   "version": "1.0.0",
-  "description": "Core software engineering workflows combining Gravitas and Superpowers: brainstorming, planning, TDD, systematic debugging, parallel subagents, git worktrees, high-stakes safety checks, and code review.",
+  "description": "Gravitas reliability workflows for software implementation, debugging, refactoring, high-stakes safety checkpoints, Python (mypy/pyright/ruff/pytest), and TypeScript.",
   "suggestedPrompts": [
-    "Brainstorm and write an implementation plan before coding",
-    "Debug this failing test systematically",
-    "Implement this feature using test-driven development"
+    "Implement or refactor this Python module with Gravitas checks",
+    "Review high-stakes changes before modifying production config or schemas",
+    "Verify this TypeScript change with strict typechecking and tests"
   ]
 }
