@@ -1,0 +1,11 @@
+{
+  "name": "frontend-design",
+  "displayName": "Frontend & UI Design",
+  "version": "1.0.0",
+  "description": "Skills for UI design contracts (UI-SPEC.md), interactive HTML mockups/sketching, and 6-pillar visual audits of frontend implementations.",
+  "suggestedPrompts": [
+    "Create a UI design contract for this frontend feature",
+    "Sketch quick HTML design mockups to explore layouts",
+    "Run a visual UI audit on the implemented frontend"
+  ]
+}

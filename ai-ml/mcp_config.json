@@ -1,0 +1,10 @@
+{
+  "mcpServers": {
+    "langchain-docs": {
+      "url": "https://docs.langchain.com/mcp"
+    },
+    "langchain-reference": {
+      "url": "https://reference.langchain.com/mcp"
+    }
+  }
+}

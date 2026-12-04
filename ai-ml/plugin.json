@@ -1,0 +1,11 @@
+{
+  "name": "ai-ml",
+  "displayName": "AI, ML & LangChain Agents",
+  "version": "1.0.0",
+  "description": "Skills and documentation MCPs for building, tracing, monitoring, evaluating, and benchmarking AI/ML and LLM agent systems with LangChain, LangGraph, Deep Agents, LangSmith, and Harbor.",
+  "suggestedPrompts": [
+    "Build an LLM agent with LangGraph or Deep Agents",
+    "Set up LangSmith tracing, offline experiments, or judge alignment",
+    "Design a Harbor benchmark or synthetic eval dataset"
+  ]
+}

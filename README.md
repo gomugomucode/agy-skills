@@ -1,0 +1,45 @@
+# Antigravity (agy) Skills Plugin Collection
+
+Portable backup of **97 Antigravity skills** organized into **4 usage-based plugins** (each with its own `plugin.json`, `skills/`, and `mcp_config.json` where applicable), ready to push to GitHub and clone/install on any laptop.
+
+## Plugins Included
+
+| Plugin Folder | Skills | MCP Servers | Usage |
+|---|---:|---|---|
+| [`ai-ml/`](./ai-ml) | 8 | `langchain-docs`, `langchain-reference` | LLM agents (LangChain, LangGraph, Deep Agents), LangSmith tracing/monitoring/experiments, Harbor eval engineering, AI specs & eval reviews |
+| [`frontend-design/`](./frontend-design) | 3 | — | Frontend UI design contracts (`UI-SPEC.md`), HTML design sketching, 6-pillar visual UI audits |
+| [`coding-engineering/`](./coding-engineering) | 19 | — | Engineering workflows (Gravitas + Superpowers): brainstorming, planning, TDD, systematic debugging, parallel subagents, git worktrees, code review, skill authoring |
+| [`gsd-project-workflow/`](./gsd-project-workflow) | 67 | `gsd` | Spec-driven project lifecycle: roadmapping, milestones, phases, codebase mapping, security/verification gates, workspaces & workstreams |
+
+> Built-in `agy` skills (such as `plugin`, `agy-customizations`, `run-workflow`, `native_swarm`, etc.) are not duplicated here because every `agy` installation already bundles them.
+
+---
+
+## Install on Another Laptop
+
+1. **Clone from your GitHub repo:**
+   ```bash
+   git clone https://github.com/gomugomucode/agy-skills.git
+   cd agy-skills
+   ```
+
+2. **Install all plugins into Antigravity (`agy`):**
+   - **Windows (PowerShell):**
+     ```powershell
+     .\install-all.ps1
+     ```
+   - **macOS / Linux:**
+     ```bash
+     chmod +x install-all.sh
+     ./install-all.sh
+     ```
+
+   Or install only the usage category you need:
+   ```bash
+   agy plugin install ./ai-ml
+   agy plugin install ./frontend-design
+   agy plugin install ./coding-engineering
+   agy plugin install ./gsd-project-workflow
+   ```
+
+3. **Start a new `agy` session** so the newly installed skills and MCP servers are loaded.

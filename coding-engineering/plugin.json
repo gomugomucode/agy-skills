@@ -1,0 +1,11 @@
+{
+  "name": "coding-engineering",
+  "displayName": "Coding & Engineering Workflows",
+  "version": "1.0.0",
+  "description": "Core software engineering workflows combining Gravitas and Superpowers: brainstorming, planning, TDD, systematic debugging, parallel subagents, git worktrees, high-stakes safety checks, and code review.",
+  "suggestedPrompts": [
+    "Brainstorm and write an implementation plan before coding",
+    "Debug this failing test systematically",
+    "Implement this feature using test-driven development"
+  ]
+}

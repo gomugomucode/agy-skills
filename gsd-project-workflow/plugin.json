@@ -1,0 +1,11 @@
+{
+  "name": "gsd-project-workflow",
+  "displayName": "GSD Project Lifecycle & Ops",
+  "version": "1.0.0",
+  "description": "Spec-driven project management, roadmapping, milestone lifecycle, codebase mapping, security/verification gates, and workspace/workstream orchestration via GSD.",
+  "suggestedPrompts": [
+    "Check GSD project progress and suggest the next step",
+    "Map this codebase and onboard existing documentation",
+    "Plan, execute, and verify the next milestone phase"
+  ]
+}
