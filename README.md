@@ -1,14 +1,14 @@
 # Antigravity (agy) Skills Plugin Collection
 
-Portable backup of **97 Antigravity skills** organized into **5 usage-based plugins** (each with its own `plugin.json`, `skills/`, and `mcp_config.json` where applicable), ready to clone from GitHub and install on any laptop.
+Portable backup of **101 Antigravity skills** organized into **5 usage-based plugins** (each with its own `plugin.json`, `skills/`, and `mcp_config.json` where applicable), ready to clone from GitHub and install on any laptop.
 
 ## Plugins Included
 
 | Plugin Folder | Skills | MCP Servers | Usage |
 |---|---:|---|---|
-| [`ai-ml/`](./ai-ml) | 8 | `langchain-docs`, `langchain-reference` | LLM agents (LangChain, LangGraph, Deep Agents), LangSmith tracing/monitoring/experiments, Harbor eval engineering, AI specs & eval reviews |
-| [`frontend-design/`](./frontend-design) | 3 | — | Frontend UI design contracts (`UI-SPEC.md`), HTML design sketching, 6-pillar visual UI audits |
-| [`coding-engineering/`](./coding-engineering) | 4 | — | Gravitas reliability workflows (`gravitas`, `gravitas-highstakes`, `gravitas-python`, `gravitas-typescript`) |
+| [`ai-ml/`](./ai-ml) | 9 | `langchain-docs`, `langchain-reference` | LLM agents (LangChain, LangGraph, Deep Agents), LangSmith tracing/monitoring/experiments, Harbor eval engineering, AI specs & eval reviews, plus `ml-training-and-eval` (classical ML / PyTorch / time-series leakage & eval hygiene) |
+| [`frontend-design/`](./frontend-design) | 5 | — | `frontend-ui-craft` (typography, tokens, layout & accessibility craft), `frontend-react-performance` (waterfalls, bundle size, RSC & re-renders), plus GSD UI contracts (`gsd-ui-phase`, `gsd-ui-review`, `gsd-sketch`) |
+| [`coding-engineering/`](./coding-engineering) | 5 | — | Gravitas reliability workflows (`gravitas`, `gravitas-highstakes`, `gravitas-python`, `gravitas-typescript`) + `clean-api-and-architecture` (layered boundaries, validation, N+1 & idempotency) |
 | [`superpowers/`](./superpowers) | 15 | — | Superpowers workflows: brainstorming, planning, TDD, systematic debugging, parallel subagents, git worktrees, code review, verification, skill authoring |
 | [`gsd-project-workflow/`](./gsd-project-workflow) | 67 | `gsd` | Spec-driven project lifecycle: roadmapping, milestones, phases, codebase mapping, security/verification gates, workspaces & workstreams |
 
